@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/ganeshrathod14/Complete-Backend/issues"
   },
-  "homepage": "https://github.com/ganeshrathod14/Complete-Backend#readme"
+  "homepage": "https://github.com/ganeshrathod14/Complete-Backend#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
 }
